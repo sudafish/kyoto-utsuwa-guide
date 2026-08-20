@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>京都器物导览</title>
+    <link rel="stylesheet" href="styles.css?v=1787358001">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="month-logo" href="#home" data-view="home" aria-label="August"><img src="assets/uploads/August.png?v=1782049616" alt="August"></a>
+      <a class="site-title" href="#home" data-view="home">京都器物导览</a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#home" data-view="home">展览</a>
+        <a href="#shops" data-view="shops">器物店</a>
+        <a href="#contact" data-view="contact">代购联系</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="view view-home is-active" id="homeView" aria-label="展览月历">
+        <div class="month-section expanded" data-month="August">
+          <h2><img class="month-name-img month-august" src="assets/uploads/August.png?v=1782049616" alt="August"></h2>
+          <div class="calendar-board" id="augustCalendar"></div>
+        </div>
+        <section class="month-section muted-month collapsed-month" data-month="September">
+          <h2><img class="month-name-img month-september" src="assets/uploads/September.png?v=1782049616" alt="September"></h2>
+          <div class="calendar-board empty-board" id="septemberCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month alt-month" data-month="October">
+          <h2><img class="month-name-img month-october" src="assets/uploads/October.png?v=1782049616" alt="October"></h2>
+          <div class="calendar-board empty-board" id="octoberCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month" data-month="November">
+          <h2><img class="month-name-img month-november" src="assets/uploads/November.png?v=1782049616" alt="November"></h2>
+          <div class="calendar-board empty-board" id="novemberCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month alt-month" data-month="December">
+          <h2><img class="month-name-img month-december" src="assets/uploads/December.png?v=1787352001" alt="December"></h2>
+          <div class="calendar-board empty-board" id="decemberCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month" data-month="January">
+          <h2><img class="month-name-img month-january" src="assets/uploads/January.png?v=1782049616" alt="January"></h2>
+          <div class="calendar-board empty-board" id="januaryCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month alt-month" data-month="February">
+          <h2><img class="month-name-img month-february" src="assets/uploads/February.png?v=1782049616" alt="February"></h2>
+          <div class="calendar-board empty-board" id="februaryCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month" data-month="March">
+          <h2><img class="month-name-img month-march" src="assets/uploads/March.png?v=1782049616" alt="March"></h2>
+          <div class="calendar-board empty-board" id="marchCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month alt-month" data-month="April">
+          <h2><img class="month-name-img month-april" src="assets/uploads/April.png?v=1782049616" alt="April"></h2>
+          <div class="calendar-board empty-board" id="aprilCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month" data-month="May">
+          <h2><img class="month-name-img month-may" src="assets/uploads/May.png?v=1782049616" alt="May"></h2>
+          <div class="calendar-board empty-board" id="mayCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month alt-month" data-month="June">
+          <h2><img class="month-name-img month-june" src="assets/uploads/June.png?v=1782049616" alt="June"></h2>
+          <div class="calendar-board empty-board" id="juneCalendar"></div>
+        </section>
+        <section class="month-section muted-month collapsed-month" data-month="July">
+          <h2><img class="month-name-img month-july" src="assets/uploads/July.png?v=1782049616" alt="July"></h2>
+          <div class="calendar-board empty-board" id="julyCalendar"></div>
+        </section>
+      </section>
+
+      <section class="view detail-view" id="detailView" aria-label="展览详情">
+        <div class="blur-layer" aria-hidden="true"></div>
+        <article class="detail-card">
+          <img src="assets/uploads/899e993edeb79ee4dbc712809ba8213d.png?v=1785942001" alt="成田周平 器と本と">
+          <div class="detail-copy">
+            <h1>【成田周平 器と本と】</h1>
+            <p class="detail-row"><span>时间：</span><span>2026年8月13日(周四) - 8月31日(周一)</span></p>
+            <p class="detail-row"><span>地点：</span><span>Community Store TO SEE<br>〒604-0005 京都府京都市中京区玉植町244<br>11:00 - 19:00　周二休息</span></p>
+            <p class="detail-row"><span>详情链接：</span><span><a href="https://www.instagram.com/narita_shuhei/" target="_blank" rel="noopener noreferrer">https://www.instagram.com/narita_shuhei/</a></span></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="view contact-view" id="contactView" aria-label="代购联系">
+        <div class="blur-layer" aria-hidden="true"></div>
+        <div class="contact-copy">
+          <h1>【代购联系】</h1>
+          <p>小红书：935883657</p>
+          <p>微信：Yukko_1018</p>
+        </div>
+      </section>
+
+      <section class="view shops-view" id="shopsView" aria-label="器物店">
+        <div class="shop-carousel" aria-label="京都推荐器物店">
+          <div class="shop-track" id="shopTrack"></div>
+          <div class="shop-info" id="shopInfo"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js?v=1787358601" type="module"></script>
+  </body>
+</html>

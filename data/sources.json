@@ -1,0 +1,35 @@
+{
+  "queries": [
+    "京都 うつわ 展 2026",
+    "京都 陶芸 個展 2026",
+    "京都 工芸 展覧会 陶磁器",
+    "京都 ギャラリー 器 展"
+  ],
+  "sources": [
+    {
+      "name": "京都陶磁器会館",
+      "url": "https://kyototoujikikaikan.or.jp/",
+      "focus": "官方イベント・展覧会、京焼・清水焼、陶磁器展、会館企画"
+    },
+    {
+      "name": "essence kyoto",
+      "url": "https://essencekyoto.com/",
+      "focus": "官方首页发布的うつわ、茶、作家個展、官方展览照片"
+    },
+    {
+      "name": "YUGEN",
+      "url": "https://www.yugen-kyoto.com/en-us",
+      "focus": "茶器、tableware、手工艺作家、店铺官方照片"
+    },
+    {
+      "name": "京都市京セラ美術館",
+      "url": "https://kyotocity-kyocera.museum/",
+      "focus": "工芸、陶芸、设计相关展览"
+    },
+    {
+      "name": "京都伝統産業ミュージアム",
+      "url": "https://kmtc.jp/",
+      "focus": "京都传统工艺展览与活动"
+    }
+  ]
+}
